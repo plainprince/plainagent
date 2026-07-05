@@ -1,0 +1,30 @@
+{
+  "name": "plainagent",
+  "version": "1.0.0",
+  "description": "A multi-model agent orchestration system with prompt improvement pipeline",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "bun run index.js",
+    "dev": "bun --watch run index.js",
+    "direct": "bun run index.js",
+    "tui": "bun run index.js",
+    "go": "bun run index.js",
+    "pipe": "cat"
+  },
+  "dependencies": {
+    "@cline/sdk": "^0.0.54",
+    "@noble/hashes": "^2.2.0",
+    "chalk": "^5.4.0",
+    "figlet": "^1.11.0",
+    "ink": "^7.1.0",
+    "ink-multiline-input": "^0.1.0",
+    "marked": "^15.0.0",
+    "oh-my-logo": "^0.5.0",
+    "react": "^19.1.0",
+    "zod": "4"
+  },
+  "overrides": {
+    "zod": "4.4.3"
+  }
+}

@@ -1,0 +1,55 @@
+# Dependencies
+node_modules/
+
+# Bun / package manager
+.pnp/
+.pnp.js
+# Keep bun.lock committed for application reproducibility — do not add here.
+
+# Build outputs (no build step yet, but safe to ignore)
+dist/
+build/
+out/
+*.tsbuildinfo
+
+# Environment / secrets — never commit
+.env
+.env.local
+.env.*.local
+api_key.txt
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+bun-error.log*
+
+# OS / editor clutter
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.fuse_hidden*
+
+# Test / coverage artifacts
+coverage/
+*.lcov
+.nyc_output/
+
+# Cache / framework scratch
+.next/
+.nuxt/
+.turbo/
+.parcel-cache/
+.cache/
+.tsbuild/
+.tscache/
+
+# Local-only artifacts someone might accidentally produce
+.tmp/
+tmp/
