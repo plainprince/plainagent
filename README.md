@@ -255,6 +255,6 @@ To contribute a prompt change, open a PR that touches **a single `.md` file** an
 
 ## License
 
-GPL-3.0-or-later — see the [LICENSE](./LICENSE) file for the full text.
+[Apache-2.0](./LICENSE) — see the `LICENSE` file for the full text.
 
-In short: you can copy, modify, and distribute this software, but any derivative work you distribute must also be released under the GPL-3.0. Source must remain open.
+In short: a permissive license. You can use, modify, and distribute this software (including commercially) with very few restrictions. Derivative works do **not** need to be open-sourced, but must include the license, state any changes you made, and not use the project name or contributors' names to endorse your derivative without permission.
