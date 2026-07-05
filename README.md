@@ -255,4 +255,6 @@ To contribute a prompt change, open a PR that touches **a single `.md` file** an
 
 ## License
 
-MIT — Do whatever you want with it!
+GPL-3.0-or-later — see the [LICENSE](./LICENSE) file for the full text.
+
+In short: you can copy, modify, and distribute this software, but any derivative work you distribute must also be released under the GPL-3.0. Source must remain open.
